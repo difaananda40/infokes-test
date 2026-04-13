@@ -13,6 +13,9 @@
     "turbo": "^2.9.5",
     "typescript": "5.9.2"
   },
+  "overrides": {
+    "elysia": "1.4.28"
+  },
   "engines": {
     "node": ">=18"
   },
